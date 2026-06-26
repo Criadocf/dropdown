@@ -1,0 +1,46 @@
+ul {
+  background-color: black;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+li {
+  float: left;
+}
+
+li a, .links {
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  padding: 10px;
+  
+}
+
+li a:hover, .botao:hover .links {
+  background: red;
+}
+
+li.botao {
+  display: inline-block;
+}
+
+.conteiner {
+  display: none;
+  position: absolute;
+  width: 150px;
+}
+
+.conteiner a {
+  color: black;
+  display: block;
+  border: 1px solid gray;
+}
+
+.botao:hover .conteiner {
+  display:block;
+}
+
+
+
